@@ -30,4 +30,4 @@ key makes the build fail instead of publishing it. Screenshots can't be checked.
 
 ## Hosting
 
-`.github/workflows/pages.yml` can publish to GitHub Pages. It is manual-only until a host is chosen; the file says how to switch on automatic builds.
+`.github/workflows/pages.yml` publishes to GitHub Pages on every push and once a day, at https://ked769.github.io. To use my own domain later, set it under Settings > Pages, add a `CNAME` file in `static/`, and update `url` in `site.json`.

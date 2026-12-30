@@ -1,15 +1,13 @@
 # Builds the site and publishes it on GitHub Pages.
 # One-time setup: Settings > Pages > Source: GitHub Actions.
-#
-# Manual only until GitHub Pages is chosen as the host. To publish on every push and once a
-# day (so new daily-security entries show up by themselves), replace the `on:` block with:
-#   on:
-#     push: { branches: [main] }
-#     schedule: [{ cron: "17 3 * * *" }]
-#     workflow_dispatch:
+# Runs on every push, once a day (so new daily-security entries show up by themselves), and on demand.
 name: Site
 
 on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 3 * * *"
   workflow_dispatch:
 
 permissions:
